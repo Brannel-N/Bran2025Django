@@ -1,0 +1,29 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<!doctype html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" href="{% static 'images/download (1).jpeg' %}">
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home</title>
+</head>
+<body>
+<a href="{% url 'my_home' %}">Home</a>
+<a href="{% url 'my_about' %}">About</a>
+<a href="{% url 'my_products' %}">Products</a>
+<a href="{% url 'my_gallery' %}">Gallery</a>
+<a href="{% url 'my_services' %}">Ourservices</a>
+<a href="{% url 'my_contacts' %}">Contacts</a>
+<h2>This is my home page</h2>
+<p><span>Bachelor of Education in ICT with Mathematics from The University of Nairobi. Skilled in ICT, data analysis,
+    teaching, problem-solving, software development, Python, Django, and educational technology. Passionate about
+    leveraging technology, data,and digital solutions to improve learning, streamline processes, and drive innovation.</span></p>
+<img src="{% static 'images/Jao.jpeg' %}" class="Pedro">
+<img src="{% static 'images/images (1).jpeg' %}" class="image1">
+</body>
+</html>
